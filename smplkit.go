@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 // Package smplkit provides a Go client for the smplkit platform.
 //
 // Quick start:

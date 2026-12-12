@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MIT
+
 # Regenerate all clients from OpenAPI specs.
 # Requires: go install github.com/oapi-codegen/oapi-codegen/v2/cmd/oapi-codegen@latest
 set -euo pipefail

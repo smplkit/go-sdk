@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package smplkit
 
 // Active-record model for client.Account().* resources.

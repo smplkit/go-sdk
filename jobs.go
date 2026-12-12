@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 // Package smplkit — Smpl Jobs SDK client (client.Jobs() on SmplClient, or
 // standalone JobsClient).
 //

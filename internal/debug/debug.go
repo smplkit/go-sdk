@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 // Package debug provides the SMPLKIT_DEBUG diagnostic facility.
 // It is an internal package and must not be imported by external packages.
 //

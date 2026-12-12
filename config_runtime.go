@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package smplkit
 
 // chainEntry holds a single config node's data for inheritance resolution.

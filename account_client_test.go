@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package smplkit
 
 // Tests for the Smpl Account client: AccountClient, SettingsClient, and the

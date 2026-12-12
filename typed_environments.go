@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package smplkit
 
 // This file wires the frozen wrapper types (FlagEnvironment,

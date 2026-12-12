@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package adapters_test
 
 import (

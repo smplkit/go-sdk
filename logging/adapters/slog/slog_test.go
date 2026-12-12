@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package slogadapter_test
 
 import (

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package smplkit
 
 // The stateless modes: Config.DisableEventBuffering (audit) and

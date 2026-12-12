@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 // Package zapadapter provides a smplkit logging adapter for go.uber.org/zap.
 //
 // Wrap your zapcore.Core with the adapter to enable smplkit-controlled log levels.

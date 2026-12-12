@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+
 """Downgrade an OpenAPI 3.1.x spec to 3.0.3 for oapi-codegen compatibility.
 
 Converts:

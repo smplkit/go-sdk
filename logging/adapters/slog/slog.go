@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 // Package slogadapter provides a smplkit logging adapter for Go's log/slog package.
 //
 // Wrap your slog.Handler with the adapter to enable smplkit-controlled log levels.

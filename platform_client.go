@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package smplkit
 
 // The Smpl Platform client — cross-cutting CRUD on client.Platform().

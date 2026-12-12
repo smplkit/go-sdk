@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package adapters
 
 // LoggingAdapter is the interface for logging framework integration.

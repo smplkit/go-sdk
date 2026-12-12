@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package smplkit
 
 // fetchAllPageSize is the page size the runtime requests when walking every

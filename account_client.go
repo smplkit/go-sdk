@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 package smplkit
 
 // The Smpl Account client — account-level settings on client.Account().
