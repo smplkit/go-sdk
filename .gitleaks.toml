@@ -1,0 +1,45 @@
+# gitleaks configuration for smplkit repositories.
+# Extends the default ruleset. Every allowlisted value below was triaged by hand as a
+# test fixture, documentation example, local-development value, or a credential for the
+# retired hosted service; see oss/secret-scan-report.md in smplkit/.github.
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "Triaged false positives and retired-service values (2026-12-12 scan)"
+regexTarget = "secret"
+regexes = [
+  '''^7f3e9a2b\-1c4d\-4e8f\-b6a5\-9d0e2f8c7b3a$''',
+  '''^9PPWaaLBpbJ1Kxph2fQoGoKJ8wGNI0lD_LyIUCj_Hr8=$''',
+  '''^acme\-corp\-a1b2c3d4$''',
+  '''^b7d1e8a04f23$''',
+  '''^cs_e2e_grandchild$''',
+  '''^e2e_grandchild$''',
+  '''^eyJhbGciOiJIUzI1NiJ9\.\.\.$''',
+  '''^hck_pk_p8oLiDExCbizo5dt7vM_21OyE2p27gGP$''',
+  '''^internal\-secret\-key\-that\-is\-long\-enough\-for\-hs256\-validation$''',
+  '''^keytest\-12345678$''',
+  '''^msft\-12345678$''',
+  '''^oidc\-test\-12345678$''',
+  '''^order\-9876\-shipped$''',
+  '''^seti_1234567890abcdef_secret_xyz$''',
+  '''^sk_api_1234567890abcdef$''',
+  '''^sk_api_ABC123def$''',
+  '''^sk_api_GIXeysi6JM98pA5$''',
+  '''^sk_api_KA\-a35ca6b6dX4C4wUx5qLon7sp9lSSF$''',
+  '''^sk_api_a1b2c3d4e5f6g7h8i9j0$''',
+  '''^sk_api_bgTD0mteC5uh8ECijHBL66ZagXLAhzwN$''',
+  '''^sk_api_def456$''',
+  '''^sk_api_scoped456$''',
+  '''^sk_api_test1234$''',
+  '''^sk_api_valid123$''',
+  '''^sk_key=with=equals$''',
+  '''^sk_live_a1b2c3d4e5f6g7h8i9j0$''',
+  '''^sk_live_abc123def456$''',
+  '''^sk_live_nonexistent$''',
+  '''^sk_live_roundtrip1234$''',
+  '''^sk_live_your_key_here$''',
+  '''^test\-secret\-key\-that\-is\-long\-enough\-for\-hs256$''',
+  '''^unverified\-12345678$''',
+]
