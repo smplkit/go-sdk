@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 //go:build ignore
 
 // Demonstrates the smplkit management SDK for Smpl Flags.

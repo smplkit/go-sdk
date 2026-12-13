@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 //go:build ignore
 
 // Demonstrates the smplkit SDK for Smpl Audit.

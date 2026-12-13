@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 //go:build ignore
 
 // Setup / cleanup helpers for jobs_showcase.go.

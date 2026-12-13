@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 //go:build ignore
 
 // Setup / cleanup helpers for logging_management_showcase.go.

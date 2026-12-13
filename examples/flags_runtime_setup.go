@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+
 //go:build ignore
 
 // Setup / cleanup helpers for flags_runtime_showcase.go.
