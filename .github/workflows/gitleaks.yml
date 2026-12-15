@@ -1,7 +1,7 @@
 name: gitleaks
 
 # Fails the build when a commit introduces a secret. Confirmed false positives
-# are allowlisted in .gitleaks.toml (see smplkit/.github oss/secret-scan-report.md).
+# are allowlisted in .gitleaks.toml (triaged in a private secret-scan report, 2026-12-12).
 on:
   push:
     branches: [main]

@@ -115,7 +115,7 @@ jobs:
     needs: [lint, test, test-min-floor]
     runs-on: ubuntu-latest
     steps:
-      - uses: smplkit/.github-public/actions/ci-gate@main
+      - uses: smplkit/.github/actions/ci-gate@main
         with:
           needs: ${{ toJson(needs) }}
 
@@ -135,7 +135,7 @@ jobs:
 
       - name: Prepare release
         id: prep
-        uses: smplkit/.github-public/actions/sdk-release-prepare@main
+        uses: smplkit/.github/actions/sdk-release-prepare@main
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
 

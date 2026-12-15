@@ -1,7 +1,7 @@
 # gitleaks configuration for smplkit repositories.
 # Extends the default ruleset. Every allowlisted value below was triaged by hand as a
 # test fixture, documentation example, local-development value, or a credential for the
-# retired hosted service; see oss/secret-scan-report.md in smplkit/.github.
+# retired hosted service; triaged in a private secret-scan report (2026-12-12).
 
 [extend]
 useDefault = true
